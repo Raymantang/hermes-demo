@@ -1,0 +1,75 @@
+# 系统文件
+.*
+!.gitignore
+!.gitattributes
+
+# 日志文件
+*.log
+logs/
+*.log.*
+
+# 缓存和临时文件
+.cache/
+*.cache
+*.tmp
+temp/
+tmp/
+
+# Python 相关
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 数据文件
+*_analysis.json
+*.json
+*.csv
+*.xlsx
+*.xls
+
+# 压缩包
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.zip
+*.rar
+
+# 项目特定文件
+hermes-data/
+hermes-skills-backup*
+hermes-webui-backup*
+stock_cache/
+myenv/
+
+# IDE 和编辑器文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
